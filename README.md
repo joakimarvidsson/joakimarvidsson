@@ -14,17 +14,15 @@ Production lakehouse ownership (Databricks on AWS), operational analytics activa
 
 Python · SQL · Databricks · AWS · Terraform · Spark · LightGBM/XGBoost · PyTorch · dbt · AI agents
 
-## Open source
+## Selected public work
 
-Selected originals are temporarily **private** while I finish polish, secret hygiene, and docs for a small public showcase (target: ≤5 authored repos).
+| Repo | Why it matters |
+|------|----------------|
+| **[pipelinebench](https://github.com/joakimarvidsson/pipelinebench)** | Open benchmark: *can your AI agent fix a broken data pipeline?* (viral / AI+DE) |
+| **[repo-radar](https://github.com/joakimarvidsson/repo-radar)** | Local-first scanner for messy multi-repo machines (engineering taste) |
+| **[aws-ndis-data-pipeline](https://github.com/joakimarvidsson/aws-ndis-data-pipeline)** | Portfolio DE demo on **public** NDIS open data (Terraform / S3 / Spark) |
 
-Upcoming public pins (when ready):
-
-- **PipelineBench** — open benchmark: can your AI agent fix a broken data pipeline?
-- **repo-radar** — local-first scanner for messy multi-repo machines
-- A sanitized data-engineering demo (AWS / lakehouse patterns on open data)
-
-Forks and course dumps are intentionally not showcased.
+Other originals stay private (active research, products, or sensitive). Forks are not portfolio evidence.
 
 ## Elsewhere
 
