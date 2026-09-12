@@ -24,6 +24,8 @@ Python · SQL · Databricks · AWS · Terraform · Spark · LightGBM/XGBoost · 
 
 Other originals stay private (active research, products, or sensitive). Forks are not portfolio evidence.
 
+Tournament ML execution repos (Numerai Classic/Signals, CrowdCent, YIEDL) stay private; a future public methodology writeup will be separate from those codebases.
+
 ## Elsewhere
 
 - LinkedIn: [joakim-arvidsson-7a2ab8](https://www.linkedin.com/in/joakim-arvidsson-7a2ab8)
