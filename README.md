@@ -18,7 +18,7 @@ Both tools passed all 12 tasks in the first matched pilot. [Explore the results]
 
 ### [Agentic Data Engineer](https://github.com/joakimarvidsson/agentic-data-engineer) · Repair workflow
 
-A failed pipeline becomes a reviewable patch. The agent tests a proposed change in Docker and leaves the original workspace intact. [Six offline demonstrations](https://github.com/joakimarvidsson/agentic-data-engineer/blob/main/reports/comparison.md) show how the workflow handles common defects using deterministic rules.
+A failed pipeline becomes a reviewable patch. The agent tests a proposed change in Docker and leaves the original workspace intact. [Six offline demonstrations](https://github.com/joakimarvidsson/agentic-data-engineer/blob/main/reports/comparison.md) show how the workflow handles common defects using deterministic rules. In a [separate comparison](https://github.com/joakimarvidsson/agentic-data-engineer/blob/main/reports/handoff.md), all three workflows passed on the first attempt across twelve tasks. The study leaves the value of retries open.
 
 ### [Franchise Loan Stats](https://franchiseloanstats.com/) · Independent data product
 
