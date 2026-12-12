@@ -1,32 +1,45 @@
-# Joakim (Jo) Arvidsson
+# Joakim Arvidsson
 
-Lead / Senior Data Engineer · AI/ML Engineer · Data Platform Architect — Brisbane, Australia.
+**Senior Data Engineer · Applied ML & AI evaluation · Brisbane, Australia**
 
-Production lakehouse ownership (Databricks on AWS), operational analytics activation, and applied ML — with tournament-grade quantitative research (Kaggle Legacy Grandmaster, Numerai) as a differentiator.
+I build data platforms, machine learning systems and tools for evaluating AI agents. My work spans production lakehouses on AWS and Databricks, competitive machine learning and independent data products.
 
-## Focus
+Right now I’m testing a question that comes up whenever an agent fixes a broken pipeline. **Will the fix still work when tomorrow’s data arrives?**
 
-- **Data platforms** — medallion architectures, Unity Catalog, CDC/ingestion, governed semantic layers, cost governance
-- **Applied AI/ML** — time-series modelling, evaluation harnesses for AI coding agents on real data-engineering failures
-- **Engineering systems** — local-first tooling, agent workflows, reproducible research labs
+## Featured projects
 
-## Tech
+### [PipelineBench](https://github.com/joakimarvidsson/pipelinebench) · AI evaluation
 
-Python · SQL · Databricks · AWS · Terraform · Spark · LightGBM/XGBoost · PyTorch · dbt · AI agents
+Eight offline tasks test whether coding agents can repair data pipelines. One example starts with a stale update that brings a deleted account back to life. A repair has to preserve the deletion across checkpoints, even when events arrive out of order.
 
-## Selected public work
+[Replay the terminal demo](https://github.com/joakimarvidsson/pipelinebench/blob/main/docs/demo.md) · [Inspect the agent runs](https://github.com/joakimarvidsson/pipelinebench/blob/main/docs/baselines.md)
 
-| Repo | Why it matters |
-|------|----------------|
-| **[pipelinebench](https://github.com/joakimarvidsson/pipelinebench)** | Open benchmark: *can your AI agent fix a broken data pipeline?* (viral / AI+DE) |
-| **[repo-radar](https://github.com/joakimarvidsson/repo-radar)** | Local-first scanner for messy multi-repo machines (engineering taste) |
-| **[aws-ndis-data-pipeline](https://github.com/joakimarvidsson/aws-ndis-data-pipeline)** | Portfolio DE demo on **public** NDIS open data (Terraform / S3 / Spark) |
+### [Franchise Loan Stats](https://franchiseloanstats.com/) · Independent data product
 
-Other originals stay private (active research, products, or sensitive). Forks are not portfolio evidence.
+I built a public site for buyers who want to see how borrowers financing the same franchise have fared. The pipeline resolves brand identities across nearly two million SBA approval records and publishes the results with uncertainty intervals.
 
-Tournament ML execution repos (Numerai Classic/Signals, CrowdCent, YIEDL) stay private; a future public methodology writeup will be separate from those codebases.
+[![Search historical SBA loan outcomes by franchise](https://raw.githubusercontent.com/joakimarvidsson/franchise-loan-stats/main/docs/home.png)](https://franchiseloanstats.com/)
 
-## Elsewhere
+[Explore a brand](https://franchiseloanstats.com/brands/subway/) · [Read the source](https://github.com/joakimarvidsson/franchise-loan-stats)
 
-- LinkedIn: [joakim-arvidsson-7a2ab8](https://www.linkedin.com/in/joakim-arvidsson-7a2ab8)
-- Kaggle: [joebeachcapital](https://www.kaggle.com/joebeachcapital)
+### [Temporal ML Lab](https://github.com/joakimarvidsson/temporal-ml-lab) · Applied machine learning
+
+Boosted trees beat a historical baseline on two scoring rules in five annual backtests. They also overestimated charge-offs every year. The experiment shows why I check calibration alongside model rankings.
+
+[![Five annual cohorts showing the gap between predicted and observed rates](https://raw.githubusercontent.com/joakimarvidsson/temporal-ml-lab/main/rates.svg)](https://github.com/joakimarvidsson/temporal-ml-lab/blob/main/report.md)
+
+## Engineering and research
+
+- **Data platforms** — [AWS NDIS Data Pipeline](https://github.com/joakimarvidsson/aws-ndis-data-pipeline) pairs local validation and replay tests on public aggregates with Terraform and Spark examples.
+- **Developer tooling** — [repo-radar](https://github.com/joakimarvidsson/repo-radar) finds duplicate repositories and produces a [ranked handoff](https://github.com/joakimarvidsson/repo-radar/blob/main/examples/agent_handoff.md) for coding agents.
+- **Quantitative research** — I use time-aware validation and study how models behave across changing market conditions in competitive ML.
+
+## Selected technical writing
+
+- [How one brand can have several loan histories](https://github.com/joakimarvidsson/franchise-loan-stats/blob/main/docs/engineering.md)
+- [When a better Brier score still leaves a calibration gap](https://github.com/joakimarvidsson/temporal-ml-lab/blob/main/report.md)
+- [How PipelineBench separates repair from evaluation](https://github.com/joakimarvidsson/pipelinebench/blob/main/docs/architecture.md)
+
+## Professional background
+
+[LinkedIn](https://www.linkedin.com/in/joakim-arvidsson-7a2ab8) · [Kaggle](https://www.kaggle.com/joebeachcapital) — Discussions Legacy Grandmaster, Competitions Expert
