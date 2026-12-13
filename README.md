@@ -12,7 +12,7 @@ Right now I’m testing a question that comes up whenever an agent fixes a broke
 
 ### [PipelineBench](https://github.com/joakimarvidsson/pipelinebench) · AI evaluation
 
-Thirty-six offline tasks test whether coding agents can repair data pipelines. One example starts with a stale update that brings a deleted account back to life. A repair has to preserve the deletion across checkpoints, even when events arrive out of order.
+The original 36 offline tasks now have a separate [12-incident track](https://github.com/joakimarvidsson/pipelinebench/blob/main/docs/incidents.md) for repairs spanning two files. A host-side scorer compares each response with answers kept outside the container. One example starts with a stale update that brings a deleted account back to life. A repair has to preserve the deletion across checkpoints, even when events arrive out of order.
 
 Both tools passed all 12 tasks in the first matched pilot. [Explore the results](https://joakimarvidsson.github.io/pipelinebench/) or [read why the tie leaves the hardest question open](https://github.com/joakimarvidsson/pipelinebench/blob/main/docs/pilot.md).
 
@@ -36,6 +36,8 @@ Boosted trees beat a historical baseline on two scoring rules in five annual bac
 
 ## Engineering and research
 
+- **Databricks cost analysis** — [Lakehouse Cost Audit](https://github.com/joakimarvidsson/lakehouse-cost-audit) reconciles signed usage with historical rates. [Inspect the synthetic ledger](https://joakimarvidsson.github.io/research/#finops) to see why a smaller bill alone cannot establish savings.
+- **Quantitative diagnostics** — [Numerai Unity EDA](https://github.com/joakimarvidsson/numerai-unity-eda) uses a [simulated panel](https://joakimarvidsson.github.io/research/#unity) to show how stable feature bins can conceal changes in coverage and missingness.
 - **Reliability** — [Lakehouse Reliability Lab](https://github.com/joakimarvidsson/lakehouse-reliability-lab) tests twelve ways a data refresh can fail, from a missing partition to an interrupted write. [Read the recovery runbook](https://github.com/joakimarvidsson/lakehouse-reliability-lab/blob/main/docs/recovery.md).
 - **Data platforms** — [AWS NDIS Data Pipeline](https://github.com/joakimarvidsson/aws-ndis-data-pipeline) pairs local validation and replay tests on public aggregates with Terraform and Spark examples.
 - **Developer tooling** — [repo-radar](https://github.com/joakimarvidsson/repo-radar) finds duplicate repositories and produces a [ranked handoff](https://github.com/joakimarvidsson/repo-radar/blob/main/examples/agent_handoff.md) for coding agents.
