@@ -12,13 +12,13 @@ Right now I’m testing a question that comes up whenever an agent fixes a broke
 
 ### [PipelineBench](https://github.com/joakimarvidsson/pipelinebench) · AI evaluation
 
-The original 36 offline tasks now have a separate [12-incident track](https://github.com/joakimarvidsson/pipelinebench/blob/main/docs/incidents.md) for repairs spanning two files. A host-side scorer compares each response with answers kept outside the container. One example starts with a stale update that brings a deleted account back to life. A repair has to preserve the deletion across checkpoints, even when events arrive out of order.
+The [multi-file study](https://joakimarvidsson.github.io/pipelinebench/incidents/) tested three workflows on twelve incidents in 36 fresh Codex sessions. A host-side scorer checked each response against answers kept outside the container. **35 passed on the first try.** In the remaining case, an older label overwrote a newer one. [See how a retry fixed it](https://github.com/joakimarvidsson/pipelinebench/blob/main/docs/incident-pilot.md).
 
-Both tools passed all 12 tasks in the first matched pilot. [Explore the results](https://joakimarvidsson.github.io/pipelinebench/) or [read why the tie leaves the hardest question open](https://github.com/joakimarvidsson/pipelinebench/blob/main/docs/pilot.md).
+The [original 36-task suite](https://github.com/joakimarvidsson/pipelinebench) also supports an [earlier Claude and Codex pilot](https://joakimarvidsson.github.io/pipelinebench/) on twelve single-file tasks.
 
 ### [Agentic Data Engineer](https://github.com/joakimarvidsson/agentic-data-engineer) · Repair workflow
 
-A failed pipeline becomes a reviewable patch. The agent tests a proposed change in Docker and leaves the original workspace intact. [Six offline demonstrations](https://github.com/joakimarvidsson/agentic-data-engineer/blob/main/reports/comparison.md) show how the workflow handles common defects using deterministic rules. In a [separate comparison](https://github.com/joakimarvidsson/agentic-data-engineer/blob/main/reports/handoff.md), all three workflows passed on the first attempt across twelve tasks. The study leaves the value of retries open.
+A failed pipeline becomes a reviewable patch. The agent tests a proposed change in Docker and leaves the original workspace intact. [Six offline demonstrations](https://github.com/joakimarvidsson/agentic-data-engineer/blob/main/reports/comparison.md) show how the workflow handles common defects using deterministic rules. The [incident exchange](https://github.com/joakimarvidsson/agentic-data-engineer/blob/main/reports/incident-exchange.md) separates the feedback an author sees from the final evaluation.
 
 ### [Franchise Loan Stats](https://franchiseloanstats.com/) · Independent data product
 
