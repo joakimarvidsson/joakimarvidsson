@@ -2,7 +2,7 @@
 
 A retry policy has a blind spot. If a repair passes the checks that decide whether to retry, the agent never learns that anything is wrong.
 
-I saw this in [324 PipelineBench trials](https://joakimarvidsson.github.io/pipelinebench/cross-provider/). Each of three coding tools attempted the same 36 tasks in three fresh sessions. I supplied the starter, public examples and sample data. Each session had ten minutes and up to three proposals. Only a failed public check triggered a revision. After the session closed, I scored the submitted code against the combined suite, including withheld cases.
+I saw this in [324 PipelineBench trials](https://joakimarvidsson.github.io/pipelinebench/cross-provider/). With tool calls disabled, three coding agents each attempted the same 36 single-file tasks in three fresh sessions. I supplied the starter, public examples and sample data. Each session had ten minutes and up to three proposals. Only a failed public check triggered a revision. After the session closed, I scored the submitted code against the combined suite, including withheld cases.
 
 ## Follow the failures
 
@@ -20,7 +20,7 @@ The five misses clustered on three tasks. Every one also had successful runs. A 
 
 ## What I would change in a review
 
-Consider a feed that reports amounts in cents. A new supplier sends dollars in the same numeric column. Type checks still pass. A batch full of zeroes will even reconcile under either interpretation. A better contract pairs a nonzero amount with an explicit unit and checks that two representations of the same value produce the same normalized result.
+The [public currency migration contract](https://github.com/joakimarvidsson/pipelinebench/blob/v0.3.0/benchmark/tasks/silent_unit_drift/problem.md) accepts USD text in `amount` and an integer in `amount_cents`. When both appear, they must agree. Start with `{"amount":"1.20","amount_cents":120,"id":1}`. Change 120 to 12 and require rejection. Both fields still pass their individual type checks. The disagreement appears only when you compare them.
 
 That example illustrates a test design principle. It does not reconstruct the withheld fixture. For a top-k pipeline, I would check the amount of state retained as input grows. For a sorted join, I would test repeated keys and both ends of the allowed range.
 

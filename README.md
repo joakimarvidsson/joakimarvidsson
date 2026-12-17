@@ -4,15 +4,13 @@
 
 [Portfolio](https://joakimarvidsson.github.io/) · [Research and interactive demos](https://joakimarvidsson.github.io/research/) · [Contact](https://joakimarvidsson.github.io/contact/)
 
-I build data platforms, machine learning systems and tools for evaluating AI agents. My work spans production lakehouses on AWS and Databricks, competitive machine learning and independent data products.
-
-Right now I’m testing a question that comes up whenever an agent fixes a broken pipeline. **Will the fix still work when tomorrow’s data arrives?**
+I built [Franchise Loan Stats](https://franchiseloanstats.com/) to help buyers compare historical SBA loan outcomes. I also tested three coding tools on 36 data pipeline tasks. **Five repairs passed visible examples but failed additional checks.** [Read the 324-trial study](https://joakimarvidsson.github.io/pipelinebench/cross-provider/).
 
 ## Featured projects
 
 ### [PipelineBench](https://github.com/joakimarvidsson/pipelinebench) · AI evaluation
 
-I evaluated Claude Code, Codex and Cursor in [324 trials across 36 tasks](https://joakimarvidsson.github.io/pipelinebench/cross-provider/). **Five repairs passed the examples and failed additional checks.** The retry policy missed all five. [Read the analysis](https://github.com/joakimarvidsson/joakimarvidsson/blob/main/writing/repair-tests.md) · [Download the data](https://joakimarvidsson.github.io/pipelinebench/cross-provider/results.csv)
+I ran Claude Code, Codex and Cursor three times per task. Only visible failures triggered a retry. [See what the retry policy missed](https://github.com/joakimarvidsson/joakimarvidsson/blob/main/writing/repair-tests.md) · [Download the data](https://joakimarvidsson.github.io/pipelinebench/cross-provider/results.csv)
 
 In a [separate multi-file study](https://joakimarvidsson.github.io/pipelinebench/incidents/), 35 of 36 Codex sessions passed on the first try. [See how a retry fixed a stale label](https://github.com/joakimarvidsson/pipelinebench/blob/main/docs/incident-pilot.md).
 
