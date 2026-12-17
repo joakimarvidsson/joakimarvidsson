@@ -12,9 +12,9 @@ Right now I’m testing a question that comes up whenever an agent fixes a broke
 
 ### [PipelineBench](https://github.com/joakimarvidsson/pipelinebench) · AI evaluation
 
-The [multi-file study](https://joakimarvidsson.github.io/pipelinebench/incidents/) tested three workflows on twelve incidents in 36 fresh Codex sessions. A host-side scorer checked each response against answers kept outside the container. **35 passed on the first try.** In the remaining case, an older label overwrote a newer one. [See how a retry fixed it](https://github.com/joakimarvidsson/pipelinebench/blob/main/docs/incident-pilot.md).
+I evaluated Claude Code, Codex and Cursor in [324 trials across 36 tasks](https://joakimarvidsson.github.io/pipelinebench/cross-provider/). **Five repairs passed the examples and failed additional checks.** The retry policy missed all five. [Read the analysis](https://github.com/joakimarvidsson/joakimarvidsson/blob/main/writing/repair-tests.md) · [Download the data](https://joakimarvidsson.github.io/pipelinebench/cross-provider/results.csv)
 
-The [original 36-task suite](https://github.com/joakimarvidsson/pipelinebench) also supports an [earlier Claude and Codex pilot](https://joakimarvidsson.github.io/pipelinebench/) on twelve single-file tasks.
+In a [separate multi-file study](https://joakimarvidsson.github.io/pipelinebench/incidents/), 35 of 36 Codex sessions passed on the first try. [See how a retry fixed a stale label](https://github.com/joakimarvidsson/pipelinebench/blob/main/docs/incident-pilot.md).
 
 ### [Agentic Data Engineer](https://github.com/joakimarvidsson/agentic-data-engineer) · Repair workflow
 
@@ -45,6 +45,7 @@ Boosted trees beat a historical baseline on two scoring rules in five annual bac
 
 ## Selected technical writing
 
+- [Five pipeline repairs that passed the examples and still failed](https://github.com/joakimarvidsson/joakimarvidsson/blob/main/writing/repair-tests.md)
 - [Designing data pipelines that survive failure](https://github.com/joakimarvidsson/lakehouse-reliability-lab/blob/main/docs/reliability.md)
 - [How one brand can have several loan histories](https://github.com/joakimarvidsson/franchise-loan-stats/blob/main/docs/engineering.md)
 - [When a better Brier score still leaves a calibration gap](https://github.com/joakimarvidsson/temporal-ml-lab/blob/main/report.md)
