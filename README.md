@@ -14,6 +14,12 @@ I ran Claude Code, Codex and Cursor three times per task. Only visible failures 
 
 In a [separate multi-file study](https://joakimarvidsson.github.io/pipelinebench/incidents/), 35 of 36 Codex sessions passed on the first try. [See how a retry fixed a stale label](https://github.com/joakimarvidsson/pipelinebench/blob/main/docs/incident-pilot.md).
 
+### [OpenLakehouse](https://github.com/joakimarvidsson/OpenLakehouse) · Self-hosted data platform
+
+I’m building a workspace for SQL, pipelines and machine learning on Apache Iceberg, with Apache Polaris managing the catalog. The [market-data pipeline](https://github.com/joakimarvidsson/OpenLakehouse/blob/main/domains/markets/src/openlakehouse_markets/pipeline.py) quarantines invalid rows, deduplicates synthetic daily prices and computes returns and volatility. AI assistants can [query the catalog through read-only MCP tools](https://github.com/joakimarvidsson/OpenLakehouse/blob/main/docs/mcp.md).
+
+[Architecture](https://github.com/joakimarvidsson/OpenLakehouse/blob/main/ARCHITECTURE.md) · [Pre-1.0 capabilities and limitations](https://github.com/joakimarvidsson/OpenLakehouse/blob/main/docs/capability-matrix.md)
+
 ### [Agentic Data Engineer](https://github.com/joakimarvidsson/agentic-data-engineer) · Repair workflow
 
 A failed pipeline becomes a reviewable patch. The agent tests a proposed change in Docker and leaves the original workspace intact. [Six offline demonstrations](https://github.com/joakimarvidsson/agentic-data-engineer/blob/main/reports/comparison.md) show how the workflow handles common defects using deterministic rules. The [incident exchange](https://github.com/joakimarvidsson/agentic-data-engineer/blob/main/reports/incident-exchange.md) separates the feedback an author sees from the final evaluation.
